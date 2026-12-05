@@ -168,6 +168,9 @@
               <select id="can" name="can">
                 <option value="15173">15173</option>
                 <option value="9118">9118</option>
+                <option value="15153">15153</option>
+                <option value="884">884</option>
+                <option value="672">672</option>
                 <option value="custom">Custom</option>
               </select>
             </div>
@@ -260,7 +263,10 @@
       const $ = id => document.getElementById(id);
       const cans = {
         "15173": { tb: 0.28, tc: 0.26 },
-        "9118": { tb: 0.23, tc: 0.24 }
+        "9118": { tb: 0.23, tc: 0.24 },
+        "15153": { tb: 0.24, tc: 0.27 },
+        "884": { tb: 0.18, tc: 0.20 },
+        "672": { tb: 0.18, tc: 0.20 }
       };
       const form = $("calculator");
       const rows = []; // { code, W, BH, CH, lbh, overlap }
